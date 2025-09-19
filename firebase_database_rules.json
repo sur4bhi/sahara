@@ -1,0 +1,57 @@
+{
+  "rules": {
+    "seniors": {
+      "$uid": {
+        ".read": "$uid == auth.uid || root.child('seniors').child(auth.uid).child('shareWithNGO').val() == true",
+        ".write": "$uid == auth.uid",
+        "phone": {
+          ".read": "$uid == auth.uid"
+        },
+        "shareWithNGO": {
+          ".read": "$uid == auth.uid"
+        }
+      }
+    },
+    "groups": {
+      ".read": "auth != null",
+      "$groupId": {
+        ".write": "auth != null && (root.child('volunteers').child(auth.uid).exists() || root.child('seniors').child(auth.uid).exists())",
+        "members": {
+          "$memberId": {
+            ".write": "$memberId == auth.uid"
+          }
+        }
+      }
+    },
+    "events": {
+      ".read": "auth != null",
+      "$eventId": {
+        ".write": "auth != null && (root.child('volunteers').child(auth.uid).exists() || root.child('seniors').child(auth.uid).exists())",
+        "attendees": {
+          "$attendeeId": {
+            ".write": "$attendeeId == auth.uid"
+          }
+        }
+      }
+    },
+    "volunteers": {
+      ".read": "auth != null"
+    },
+    "ngos": {
+      ".read": "auth != null"
+    },
+    "notifications": {
+      "$notifId": {
+        ".read": "data.child('to').val() == auth.uid",
+        ".write": "root.child('volunteers').child(auth.uid).exists() || data.child('to').val() == auth.uid"
+      }
+    },
+    "whatsappQueue": {
+      ".read": "root.child('volunteers').child(auth.uid).exists()",
+      ".write": "root.child('volunteers').child(auth.uid).exists()"
+    },
+    "system": {
+      ".read": "auth != null"
+    }
+  }
+}

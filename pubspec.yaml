@@ -1,0 +1,78 @@
+name: senior_citizen_app
+description: A voice-first, accessible mobile app for senior citizens to connect with local communities, events, and volunteers.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.1.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # State Management
+  flutter_riverpod: ^2.4.5
+  
+  # Firebase
+  firebase_core: ^2.17.0
+  firebase_auth: ^4.12.0
+  firebase_database: ^10.3.0
+  firebase_messaging: ^14.7.0
+  firebase_storage: ^11.4.0
+  
+  # UI & Navigation
+  go_router: ^12.1.1
+  flutter_localizations:
+    sdk: flutter
+  intl: ^0.18.1
+  
+  # Voice & Speech
+  speech_to_text: ^6.3.0
+  flutter_tts: ^3.8.3
+  
+  # Location
+  geolocator: ^10.1.0
+  permission_handler: ^11.0.1
+  
+  # Phone & Contacts
+  url_launcher: ^6.2.1
+  
+  # Image & Media
+  image_picker: ^1.0.4
+  cached_network_image: ^3.3.0
+  
+  # Storage & Cache
+  shared_preferences: ^2.2.2
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  
+  # Connectivity
+  connectivity_plus: ^5.0.1
+  
+  # Utils
+  uuid: ^4.1.0
+  
+  # Material Design
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  hive_generator: ^2.0.1
+  build_runner: ^2.4.7
+
+flutter:
+  uses-material-design: true
+  generate: true
+  
+  assets:
+    - assets/images/
+    - assets/icons/
+    
+  fonts:
+    - family: Roboto
+      fonts:
+        - asset: assets/fonts/Roboto-Regular.ttf
+        - asset: assets/fonts/Roboto-Bold.ttf
+          weight: 700

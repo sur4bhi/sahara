@@ -1,0 +1,159 @@
+{
+  "@@locale": "en",
+  "appTitle": "Senior Community",
+  "@appTitle": {
+    "description": "The title of the application"
+  },
+  "welcome": "Welcome!",
+  "@welcome": {
+    "description": "Welcome message"
+  },
+  "phoneNumber": "Phone Number",
+  "@phoneNumber": {
+    "description": "Label for phone number input field"
+  },
+  "enterPhoneNumber": "Enter your phone number",
+  "@enterPhoneNumber": {
+    "description": "Hint text for phone number field"
+  },
+  "sendOTP": "Send OTP",
+  "@sendOTP": {
+    "description": "Button text to send OTP"
+  },
+  "verifyOTP": "Verify OTP",
+  "@verifyOTP": {
+    "description": "Button text to verify OTP"
+  },
+  "enterOTP": "Enter OTP",
+  "@enterOTP": {
+    "description": "Label for OTP input"
+  },
+  "resendOTP": "Resend OTP",
+  "@resendOTP": {
+    "description": "Button text to resend OTP"
+  },
+  "name": "Name",
+  "@name": {
+    "description": "Label for name field"
+  },
+  "age": "Age",
+  "@age": {
+    "description": "Label for age field"
+  },
+  "language": "Language",
+  "@language": {
+    "description": "Label for language selection"
+  },
+  "interests": "Interests",
+  "@interests": {
+    "description": "Label for interests selection"
+  },
+  "events": "Events",
+  "@events": {
+    "description": "Events section title"
+  },
+  "groups": "Groups",
+  "@groups": {
+    "description": "Groups section title"
+  },
+  "volunteers": "Volunteers",
+  "@volunteers": {
+    "description": "Volunteers section title"
+  },
+  "profile": "Profile",
+  "@profile": {
+    "description": "Profile section title"
+  },
+  "settings": "Settings",
+  "@settings": {
+    "description": "Settings section title"
+  },
+  "home": "Home",
+  "@home": {
+    "description": "Home screen title"
+  },
+  "next": "Next",
+  "@next": {
+    "description": "Next button text"
+  },
+  "previous": "Previous",
+  "@previous": {
+    "description": "Previous button text"
+  },
+  "save": "Save",
+  "@save": {
+    "description": "Save button text"
+  },
+  "cancel": "Cancel",
+  "@cancel": {
+    "description": "Cancel button text"
+  },
+  "loading": "Loading...",
+  "@loading": {
+    "description": "Loading indicator text"
+  },
+  "error": "Error",
+  "@error": {
+    "description": "Error message title"
+  },
+  "voiceAssistant": "Voice Assistant",
+  "@voiceAssistant": {
+    "description": "Voice assistant title"
+  },
+  "pressToSpeak": "Press to speak",
+  "@pressToSpeak": {
+    "description": "Instruction for voice input"
+  },
+  "listening": "Listening...",
+  "@listening": {
+    "description": "Status when listening to voice"
+  },
+  "emergency": "Emergency",
+  "@emergency": {
+    "description": "Emergency button label"
+  },
+  "callVolunteer": "Call Volunteer",
+  "@callVolunteer": {
+    "description": "Button to call volunteer"
+  },
+  "findEvents": "Find Events",
+  "@findEvents": {
+    "description": "Button to find events"
+  },
+  "joinGroup": "Join Group",
+  "@joinGroup": {
+    "description": "Button to join a group"
+  },
+  "viewDetails": "View Details",
+  "@viewDetails": {
+    "description": "Button to view details"
+  },
+  "today": "Today",
+  "@today": {
+    "description": "Today filter option"
+  },
+  "thisWeek": "This Week",
+  "@thisWeek": {
+    "description": "This week filter option"
+  },
+  "all": "All",
+  "@all": {
+    "description": "All filter option"
+  },
+  "joined": "Joined",
+  "@joined": {
+    "description": "Joined filter option"
+  },
+  "going": "Going",
+  "@going": {
+    "description": "RSVP status - going"
+  },
+  "maybe": "Maybe",
+  "@maybe": {
+    "description": "RSVP status - maybe"
+  },
+  "notGoing": "Not Going",
+  "@notGoing": {
+    "description": "RSVP status - not going"
+  }
+}
